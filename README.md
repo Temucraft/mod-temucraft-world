@@ -16,6 +16,9 @@ World data for the maps salvaged from the Crazy repack and WoW Forever client fi
   scenario maps as dungeons, and difficulty rows for the instance maps that had none (Firelands Terrain 2, Well of
   Eternity heroic, Temple of the Jade Serpent, Siege of Orgrimmar, the scenarios). Made by `tools/mapfix.py`.
 - `temucraft_world_msv.sql`: only removes the Mogu'shan Vaults spawns an earlier version added (GUIDs 72xxxxx).
+- `temucraft_world_undermap_fixes.sql`: lifts 917 open-world creatures and gameobjects that stood 0.5 to 3 yards under the
+  ground (mod-ryans-debug under-map scan of Live, 2026-12-01). Each row only moves a spawn still at the scanned height, so it is
+  safe to run again. Caves, capitals and the custom dungeons are left out (mostly false alarms of the scan).
 - `temucraft_world_items.sql`: the items those instances drop (also the Deadmines and Shadowfang Keep heroic boss loot),
   with their `item_dbc` rows so the server knows the items the 3.3.5 Item.dbc doesn't have.
 - `temucraft_world_pandaria_bosses.sql`: the Pandaria world bosses on map 870: the Sha of Anger (one of four spawn
