@@ -19,6 +19,11 @@ World data for the maps salvaged from the Crazy repack and WoW Forever client fi
 - `temucraft_world_undermap_fixes.sql`: lifts 917 open-world creatures and gameobjects that stood 0.5 to 3 yards under the
   ground (mod-ryans-debug under-map scan of Live, 2026-12-01). Each row only moves a spawn still at the scanned height, so it is
   safe to run again. Caves, capitals and the custom dungeons are left out (mostly false alarms of the scan).
+- `temucraft_world_undermap_handfix_2026_12_03.sql`: hand fixes Ryan approved for spots the new maps buried: Lord
+  Kazzak and a Dreadlord out of the new Blasted Lands WMO, the Wyrmbog Firemane Scout (path cut to its first 20 points)
+  and Brimgore path, the Wyrmbog ore pool on top of the new rock, the two Dune Smashers out of the Uldum entrance
+  building (path 231200 now 4 points), and the Dalaran Crater Shield Guard and its path. Guarded on the old positions;
+  rows it deletes or renumbers are copied first into `temucraft_handfix_backup_*_2026_12_03` tables. Safe to run again.
 - `temucraft_world_items.sql`: the items those instances drop (also the Deadmines and Shadowfang Keep heroic boss loot),
   with their `item_dbc` rows so the server knows the items the 3.3.5 Item.dbc doesn't have.
 - `temucraft_world_pandaria_bosses.sql`: the Pandaria world bosses on map 870: the Sha of Anger (one of four spawn
